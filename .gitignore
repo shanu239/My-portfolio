@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules
+.next
+out
+.vercel
+
+# local environment files
+.env*
+
+# misc
+AGENTS.md
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

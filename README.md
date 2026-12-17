@@ -1,26 +1,28 @@
 # My Portfolio
 
-The portfolio site of Vaibhav Kumar: Home, Work, About and Contact in a single React component, with the scroll motion modelled on the Arpeggio template.
+The portfolio site of Vaibhav Kumar: Home, Work, About and Contact in a single React component, with the scroll motion modelled on the Arpeggio template. Built with Next.js (App Router).
 
 ## What's here
 
-| File | What it is |
+| Path | What it is |
 |---|---|
-| `portfolio.jsx` | The whole site as one client component (`"use client"`, default export `PortfolioSite`). Content, styles and motion all live inside it. Needs `react` and `lucide-react`. |
-| `portfolio-preview.html` | A single-file build of the same site with reduced-size copies of the photos built in, so it opens with a double-click. For previewing only; it isn't meant to be deployed as the site. |
+| `portfolio.jsx` | The whole site as one client component (`"use client"`, default export `PortfolioSite`). Content, styles and motion all live inside it. |
+| `app/page.jsx` | Renders the site. |
+| `app/layout.jsx` | The page shell: browser-tab title, description and theme colour. |
+| `app/globals.css` | Removes the default page margin and sets the dark page background. |
+| `portfolio-preview.html` | A single-file build of the same site with reduced-size copies of the photos built in, so it opens with a double-click. For previewing only; it isn't part of the Next.js app. |
 
-## Run it in a Next.js app
+## Run it
 
-1. Start, or open, a Next.js project that uses the App Router.
-2. `npm install lucide-react`
-3. Copy `portfolio.jsx` into the project and render it from `app/page.jsx`:
+Needs Node 20.9 or newer.
 
-   ```jsx
-   import PortfolioSite from "../portfolio";
+```bash
+npm install
+npm run dev      # http://localhost:3000
+```
 
-   export default function Page() {
-     return <PortfolioSite />;
-   }
-   ```
+For a production build, run `npm run build` and then `npm start`.
 
-Inter and Playfair Display load from Google Fonts inside the component, so there is no font setup.
+## Deploy
+
+Import the repository on [Vercel](https://vercel.com/new). It detects Next.js, so there are no settings to change.
